@@ -1,0 +1,10 @@
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\obj\Debug\Latihan Praktikum 4 (20240140185).csproj.AssemblyReference.cache
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\obj\Debug\Latihan_Praktikum_4__20240140185_.Form1.resources
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\obj\Debug\Latihan_Praktikum_4__20240140185_.Properties.Resources.resources
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\obj\Debug\Latihan Praktikum 4 (20240140185).csproj.GenerateResource.cache
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\obj\Debug\Latihan Praktikum 4 (20240140185).csproj.CoreCompileInputs.cache
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\bin\Debug\Latihan Praktikum 4 (20240140185).exe.config
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\bin\Debug\Latihan Praktikum 4 (20240140185).exe
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\bin\Debug\Latihan Praktikum 4 (20240140185).pdb
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\obj\Debug\Latihan Praktikum 4 (20240140185).exe
+C:\Users\Enzo\Documents\KULIAH UMY\SEMESTER 4\PABD\Latihan Praktikum 4 (20240140185)\Latihan Praktikum 4 (20240140185)\obj\Debug\Latihan Praktikum 4 (20240140185).pdb
